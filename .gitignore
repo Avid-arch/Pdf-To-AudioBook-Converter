@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.env
+venv/
+pymupdf-venv/
+output_folder/
+*.log
+*.mp3
+*.txt
+.vscode/
+.DS_Store
+Thumbs.db
