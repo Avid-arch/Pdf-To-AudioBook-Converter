@@ -1,4 +1,4 @@
-# Audio Converter
+# Pdf-To-AudioBook-Converter
 
 A simple Python tool that converts PDF books into audio using text extraction and text-to-speech.
 
@@ -69,3 +69,4 @@ python audioConverter.py
 
 - `.gitignore` to keep generated output and virtual environment files out of source control
 - `requirements.txt` to document dependencies
+
